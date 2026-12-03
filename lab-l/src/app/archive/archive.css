@@ -1,0 +1,33 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  border: 1px solid black;
+  background: white;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.task .title {
+  flex: 1;
+  font-size: 1.1rem;
+}
+
+.task .deadline {
+  width: 140px;
+}
+
+.task .deadline span {
+  background: orange;
+  border-radius: 8px;
+  padding: 5px 8px;
+}
+
+.task .actions {
+  width: 80px;
+  text-align: right;
+}
