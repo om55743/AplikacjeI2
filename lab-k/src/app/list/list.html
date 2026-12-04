@@ -1,0 +1,14 @@
+<h2>People</h2>
+<ul class="people">
+  @for (person of people; track $index; let i = $index) {
+    <li>
+      <a [routerLink]="['/details', i]">
+        <span class="id">#{{ i }}</span>
+        {{ person.firstName }} {{ person.lastName }}
+      </a>
+      <button type="button" class="delete" (click)="delete(i)">Delete</button>
+    </li>
+  } @empty {
+    <li class="empty">No people stored.</li>
+  }
+</ul>

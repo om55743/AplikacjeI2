@@ -1,0 +1,44 @@
+.person-form {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px 12px;
+  align-items: center;
+  max-width: 500px;
+  background: white;
+  border: 1px solid black;
+  padding: 15px 20px;
+}
+
+fieldset {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 108px 1fr;
+  gap: 8px 12px;
+  align-items: center;
+  border: 1px solid #ccc;
+  padding: 10px;
+}
+
+legend {
+  font-weight: 600;
+  padding: 0 5px;
+}
+
+input {
+  padding: 5px;
+}
+
+button {
+  grid-column: 2;
+  justify-self: start;
+  padding: 6px 20px;
+  background: #343a86;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #aaa;
+  cursor: not-allowed;
+}

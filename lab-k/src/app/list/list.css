@@ -1,0 +1,46 @@
+.people {
+  list-style: none;
+  padding: 0;
+}
+
+.people li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid black;
+  background: white;
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.people a {
+  color: #343a86;
+  text-decoration: none;
+  font-size: 1.1rem;
+}
+
+.people a:hover {
+  text-decoration: underline;
+}
+
+.id {
+  display: inline-block;
+  min-width: 40px;
+  color: #888;
+}
+
+.delete {
+  background: #c0392b;
+  color: white;
+  border: none;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.delete:hover {
+  background: #96281b;
+}
+
+.empty {
+  color: #888;
+}

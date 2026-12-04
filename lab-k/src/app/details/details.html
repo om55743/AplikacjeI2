@@ -1,0 +1,19 @@
+@if (person) {
+  <div class="card">
+    <h2>{{ person.firstName }} {{ person.lastName }}</h2>
+    <p class="id">ID: {{ id }}</p>
+    <dl>
+      <dt>Age</dt>
+      <dd>{{ person.age }}</dd>
+      <dt>City</dt>
+      <dd>{{ person.address.city }}</dd>
+      <dt>Street</dt>
+      <dd>{{ person.address.street }}</dd>
+      <dt>Post code</dt>
+      <dd>{{ person.address.postCode }}</dd>
+    </dl>
+  </div>
+} @else {
+  <p>Person with ID {{ id }} does not exist.</p>
+}
+<a routerLink="/list" class="back">&larr; Back to list</a>
